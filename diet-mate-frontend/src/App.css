@@ -1,0 +1,120 @@
+/* diet-mate-frontend/src/App.css */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* --- Filter & Search Styling --- */
+.filter-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  /* Allows wrapping on smaller screens */
+}
+
+.filter-button {
+  padding: 8px 15px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.filter-button.active {
+  background-color: #007bff;
+  /* Blue */
+  color: white;
+  border-color: #007bff;
+  box-shadow: 0 2px 4px rgba(0, 123, 255, 0.3);
+}
+
+.filter-button:hover:not(.active) {
+  background-color: #e9ecef;
+}
+
+.search-input {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 300px;
+}
+
+/* --- Food Card Styling --- */
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.food-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid #20c997;
+  /* Light green/teal accent */
+  transition: transform 0.2s;
+}
+
+.food-card:hover {
+  transform: translateY(-3px);
+}
+
+.item-name {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.5em;
+  color: #343a40;
+  margin-bottom: 5px;
+}
+
+.calorie-count {
+  font-weight: bold;
+  color: #fd7e14;
+  /* Orange for calories */
+  font-size: 1.1em;
+}
+
+.allergen-tag {
+  background-color: #ffc107;
+  /* Yellow for warning */
+  color: #343a40;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  margin-right: 5px;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.status-indicator {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+.status-available {
+  background-color: #28a745;
+  /* Green */
+}
+
+.status-unavailable {
+  background-color: #dc3545;
+  /* Red */
+}
